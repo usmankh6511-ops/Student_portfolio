@@ -76,3 +76,32 @@ main p {
     padding: 0 1rem;
   }
 }
+/* ===== Member 1 - Club Categories ===== */
+
+.club-card {
+    background: #ffffff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-left: 5px solid #1a3c34;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.club-card h3 {
+    color: #1a3c34;
+    margin-bottom: 10px;
+}
+
+.club-card p {
+    color: #444;
+}
+
+@media (max-width: 600px) {
+    .club-card {
+        padding: 15px;
+    }
+
+    .club-card h3 {
+        font-size: 1.1rem;
+    }
+}
