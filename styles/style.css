@@ -76,3 +76,127 @@ main p {
     padding: 0 1rem;
   }
 }
+/* ===== Member 1 - Club Categories ===== */
+
+.club-card {
+    background: #ffffff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-left: 5px solid #1a3c34;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.club-card h3 {
+    color: #1a3c34;
+    margin-bottom: 10px;
+}
+
+.club-card p {
+    color: #444;
+}
+
+@media (max-width: 600px) {
+    .club-card {
+        padding: 15px;
+    }
+
+    .club-card h3 {
+        font-size: 1.1rem;
+    }
+}
+
+/* ===== Member 2 - Upcoming Events ===== */
+
+.events-intro {
+    color: #444;
+    margin-bottom: 1.5rem;
+}
+
+.event-card {
+    background: #ffffff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-left: 5px solid #2e7d6f;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.event-card h3 {
+    color: #1a3c34;
+    margin: 0.5rem 0 0.75rem;
+}
+
+.event-type {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding: 0.25rem 0.6rem;
+    border-radius: 4px;
+    color: #fff;
+}
+
+.event-type.workshop {
+    background-color: #1565c0;
+}
+
+.event-type.competition {
+    background-color: #c62828;
+}
+
+.event-type.meetup {
+    background-color: #6a1b9a;
+}
+
+.event-type.seminar {
+    background-color: #ef6c00;
+}
+
+.event-meta {
+    list-style: none;
+    margin-bottom: 0.75rem;
+    color: #555;
+    font-size: 0.95rem;
+}
+
+.event-meta li {
+    margin-bottom: 0.25rem;
+}
+
+.event-card p {
+    color: #444;
+    margin-bottom: 0;
+}
+
+.events-note {
+    margin-top: 1.5rem;
+    padding: 1rem;
+    background-color: #e8f5f1;
+    border-radius: 8px;
+    color: #1a3c34;
+}
+
+.events-note a {
+    color: #1a3c34;
+    font-weight: bold;
+}
+
+.events-note a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+    .event-card {
+        padding: 15px;
+    }
+
+    .event-card h3 {
+        font-size: 1.1rem;
+    }
+
+    .event-meta {
+        font-size: 0.9rem;
+    }
+}
