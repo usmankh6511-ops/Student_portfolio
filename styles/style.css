@@ -76,3 +76,110 @@ main p {
     padding: 0 1rem;
   }
 }
+/* ===== Member 1 - Club Categories ===== */
+
+.club-card {
+    background: #ffffff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-left: 5px solid #1a3c34;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.club-card h3 {
+    color: #1a3c34;
+    margin-bottom: 10px;
+}
+
+.club-card p {
+    color: #444;
+}
+
+@media (max-width: 600px) {
+    .club-card {
+        padding: 15px;
+    }
+
+    .club-card h3 {
+        font-size: 1.1rem;
+    }
+}
+/* ===== Member 4 - Club Achievements & Highlights ===== */
+
+.highlights-hero {
+  background-color: #ffffff;
+  padding: 30px;
+  margin-bottom: 30px;
+  text-align: center;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.highlights-hero h2 {
+  color: #1a3c34;
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.highlights-hero p {
+  color: #555;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.achievements-section h2 {
+  color: #1a3c34;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.achievement-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.achievement-card {
+  background-color: #ffffff;
+  padding: 20px;
+  border-left: 5px solid #1a3c34;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.achievement-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.achievement-card h3 {
+  color: #1a3c34;
+  margin-bottom: 10px;
+}
+
+.achievement-card p {
+  color: #444;
+  margin-bottom: 0;
+}
+
+/* ===== Member 4 Responsive Design ===== */
+
+@media (max-width: 600px) {
+  .achievement-container {
+    grid-template-columns: 1fr;
+  }
+
+  .highlights-hero {
+    padding: 20px 15px;
+  }
+
+  .highlights-hero h2 {
+    font-size: 1.5rem;
+  }
+
+  .achievement-card {
+    padding: 15px;
+  }
+}
