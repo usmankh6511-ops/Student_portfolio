@@ -29,8 +29,8 @@ student-portfolio/
 ## Team
 | Role | Name |
 |------|------|
-| Team Lead | |
-| Member 1 | |
-| Member 2 | |
-| Member 3 | |
-| Member 4 | |
+| Team Lead |Usman khan |
+| Member 1 |Asad |
+| Member 2 |Fahad Khan|
+| Member 3 |Areeb |
+| Member 4 |Fahad |
